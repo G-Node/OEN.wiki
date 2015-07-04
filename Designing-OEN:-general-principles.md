@@ -2,7 +2,7 @@ As the scope of OEN is broad and multifaceted, the development of OEN has been s
 * a branch considering devices and methods and 
 * a branch considering neurophysiological concepts. 
 
-The development of OEN follows OBO Foundry principles and is made in collaboration with other key ontologies such as NIFSTD, [OBI](http://obi-ontology.org/page/Main_Page), [ERO](https://code.google.com/p/eagle-i/), [NEMO](http://nemo.nic.uoregon.edu/wiki/NEMO), [GO](http://geneontology.org/), [PATO](https://code.google.com/p/pato/) and [Neuroelectro](http://www.neuroelectro.org/).
+The development of OEN follows the [OBO Foundry principles](http://www.obofoundry.org/crit.shtml) and is made in collaboration with other key ontologies such as NIFSTD, [OBI](http://obi-ontology.org/page/Main_Page), [ERO](https://code.google.com/p/eagle-i/), [NEMO](http://nemo.nic.uoregon.edu/wiki/NEMO), [GO](http://geneontology.org/), [PATO](https://code.google.com/p/pato/) and [Neuroelectro](http://www.neuroelectro.org/).
 
 At first, we started working with the full version of OBI to guarantee the consistency of the term metadata schema. However, as the size of OBI is continuously growing and neurophysiology related concepts are in minority, it has become cumbersome to work with the full OBI ontology. 
 
