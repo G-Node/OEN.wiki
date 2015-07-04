@@ -17,7 +17,7 @@ In this documentation, you will find the following topics:
 
 1. [About the project](https://github.com/G-Node/OEN/wiki/About-the-project) 
 
-2. [An overview of OEN design and model]()
+2. [An overview of OEN design and model](https://github.com/G-Node/OEN/wiki/Designing-OEN:-general-principles)
 
 3. [A description of the python tool suite used to create OEN]()
 
