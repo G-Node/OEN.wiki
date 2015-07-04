@@ -6,12 +6,8 @@ The goal of OEN is to propose such a unique controlled vocabulary, relying on ex
 
 Experts from [G-Node] (www.g-node.org), the [INCF task force on standards for sharing of electrophysiology data] (www.incf.org/programs/datasharing/electrophysiology-task-force), [EEGBase](eegdatabase.kiv.zcu.cz/home.html), [NIF] (www.neuinfo.org) and [Neuroelectro.org] (www.neurolectro.org) gathered into a dedicated workgroup with the aim to create a common terminology, called the Ontology for Experimental Neurophysiology (OEN), that could support the aggregation of data from different data sharing platforms.
 
-The scope of OEN is to describe both the context of the data (experimental procedures, devices, setup description, acquisition settings,…) and the content of the data by providing general neuroscience concepts used to describe neurophysiology data (firing pattern, spike characteristics,…).
-
 ![Figure 1: Using OEN to enrich the different aspects of Neurophysiology data: experimental context and neuroscientific content.](https://github.com/G-Node/OEN/blob/master/documentation/images/Summary_OEN_branch.jpg)
 
 _Figure 1: Using OEN to enrich the different aspects of Neurophysiology data: experimental context and neuroscientific content._
 
-OEN is developed by Yann Le Franc (e-Science Data Factory), Antoine Brémaud (e-Science Data Factory), Anita Brandowski (NIF), Shreejoy Tripathy (Neuroelectro.org), Petr Bruha (EEGBase), Vaclav Papez (EEGBase), Thomas Wachtler (G-Node), Jan Grewe (G-Node), Roman Moucek (EEGBase)
-
-This work is supported by INCF, the German INCF Node (BMBF grant 01GQ1302) and the European Regional Development Fund (ERDF), Project "NTIS – New Technologies for Information Society", European Centre of Excellence, CZ.1.05/1.1.00/02.0090. 
+The scope of OEN is to describe both the context of the data (experimental procedures, devices, setup description, acquisition settings,…) and the content of the data by providing general neuroscience concepts used to describe neurophysiology data (firing pattern, spike characteristics,…).
