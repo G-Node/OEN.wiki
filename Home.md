@@ -5,13 +5,7 @@ This wiki contains the documentation related to OEN. This ontology is still work
 To load this ontology on Protege, you can use the following URL:
 [http://purl.org/incf/ontology/ExperimentalNeurophysiology/oen_term.owl](http://purl.org/incf/ontology/ExperimentalNeurophysiology/oen_term.owl)
 
-Some terms are still missing. **Please help us adding new terms, by posting an issue using the label "new term".**
-In the comment, please provide the following information:
-* label
-* definition
-* synonym
-* source
-* example of use
+##Discover
 
 In this documentation, you will find the following topics:
 
@@ -29,10 +23,20 @@ In this documentation, you will find the following topics:
 
 You can find a pdf version of the documentation [here](http://purl.org/incf/ontology/Computational_Neurosciences/Documentation/CNOv0_5Documentation.pdf)
 
+##Contribute
+Some terms are still missing. **Please help us adding new terms, by posting an issue using the label "new term".**
+In the comment, please provide the following information:
+
+    * label
+    * definition
+    * synonym
+    * source
+    * example of use
+
 If you have any comments on this document (typos, questions, ...) or if you wish to contribute to OEN, please contact Yann Le Franc at ylefranc"at"gmail.com
 
+##Cite
 Please cite the following reference:
-
 
 1- **Brůha P., Papež V., Brandowski A.E., Grewe J., Mouček R., Tripathy S., Wachtler T., Le Franc Y.**, 
 [_"The Ontology for Experimental Neurophysiology: a first step toward semantic annotations of neurophysiology 
