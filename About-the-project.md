@@ -22,7 +22,7 @@ As the scope of OEN is broad and multifaceted, the development of OEN has been s
 
 _Figure 2: blabla_
 
-![Figure 3: Extending the OBI model](https://github.com/G-Node/OEN/blob/classif/documentation/images/OBIextension.jpg)
+![Figure 3: Extending the OBI model](https://github.com/G-Node/OEN/blob/classif/documentation/images/OBIextension.png)
 
 _Figure 3: blabla_
 
