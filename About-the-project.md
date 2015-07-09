@@ -27,3 +27,15 @@ _Figure 2: blabla_
 _Figure 3: blabla_
 
 ## The Neurophysiological Concepts branch
+
+![Figure 4: Neurophysiology concepts in Neurolex](https://github.com/G-Node/OEN/blob/classif/documentation/images/NEurolexPhys.png)
+
+_Figure 4: blabla_
+
+![Figure 5: Querying the community](https://github.com/G-Node/OEN/blob/classif/documentation/images/Google_form.png)
+
+_Figure 5: blabla_
+
+![Figure 6: Analyzing answers](https://github.com/G-Node/OEN/blob/classif/documentation/images/GoogleAnswers.png)
+
+_Figure 6: blabla_
