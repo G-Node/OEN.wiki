@@ -11,3 +11,7 @@ Experts from [G-Node] (www.g-node.org), the [INCF task force on standards for sh
 _Figure 1: Using OEN to enrich the different aspects of Neurophysiology data: experimental context and neuroscientific content._
 
 The scope of OEN is to describe both the context of the data (experimental procedures, devices, setup description, acquisition settings,…) and the content of the data by providing general neuroscience concepts used to describe neurophysiology data (firing pattern, spike characteristics,…).
+
+As the scope of OEN is broad and multifaceted, the development of OEN has been separated along two main branches: 
+* a branch considering devices and methods and 
+* a branch considering neurophysiological concepts. 
