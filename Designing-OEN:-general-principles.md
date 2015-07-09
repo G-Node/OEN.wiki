@@ -1,7 +1,3 @@
-As the scope of OEN is broad and multifaceted, the development of OEN has been separated along two main branches: 
-* a branch considering devices and methods and 
-* a branch considering neurophysiological concepts. 
-
 The development of OEN follows the [OBO Foundry principles](http://www.obofoundry.org/crit.shtml) and is made in collaboration with other key ontologies such as NIFSTD, [OBI](http://obi-ontology.org/page/Main_Page), [ERO](https://code.google.com/p/eagle-i/), [NEMO](http://nemo.nic.uoregon.edu/wiki/NEMO), [GO](http://geneontology.org/), [PATO](https://code.google.com/p/pato/) and [Neuroelectro](http://www.neuroelectro.org/).
 
 ## Creating the ontology owl file:
