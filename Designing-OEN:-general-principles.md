@@ -11,3 +11,31 @@ To import the terms, we created a unique Ontofox Input file, named [Ontofox_inpu
 ## Collecting relevant terms
 
 The first phase of the design was the harvesting of terms/concepts from different resources and pull them into a spreadsheet. 
+
+## Mapping term collection to relevant existing ontologies
+
+In this first phase, we focused on OBI, ERO, NEMO and Neurolex/NIFSTD
+
+## Categorizing term and validating/extending mapping results
+
+lead to two lists of terms: terms to be imported from OBI, ERO and other relevant ontologies from the OBO foundry repository using the Ontofox services. This service implements the recommandations developed by Melanie Courtot (cite Courtot).
+
+## Importing terms from existing ontologies
+
+Create a unique input file with key superclasses from OBI and the base ontology BFO.The key superclasses are "device", "device settings", ... to implement model (described in about the project - LINK)
+Import terms as subclass of thing. This can be modified with a short script to direct import into OBI. 
+Only import term metadata. 
+
+Extend input file with list of mapped terms. Use superclasses to classify the imported terms. 
+
+## Create new OEN terms
+
+Write directly into the oen_term owl file with list from csv and attribute automatically oen_ids from "oen_0000001" to "oen_0000999". The set of value from oen_00001000 to oen_00001999" has been attributed to Neurophysiological Concepts. 
+All the new terms are automatically considered as subclasses of oen_0000000: unclassified terms.
+
+## Classifying the terms
+
+## Defining the terms
+
+
+
