@@ -1,12 +1,12 @@
-The development of OEN follows the [OBO Foundry principles](http://www.obofoundry.org/crit.shtml) and is made in collaboration with other key ontologies such as NIFSTD, [OBI](http://obi-ontology.org/page/Main_Page), [ERO](https://code.google.com/p/eagle-i/), [NEMO](http://nemo.nic.uoregon.edu/wiki/NEMO), [GO](http://geneontology.org/), [PATO](https://code.google.com/p/pato/) and [Neuroelectro](http://www.neuroelectro.org/).
+The development of OEN follows the [OBO Foundry principles](http://www.obofoundry.org/crit.shtml) and is made in collaboration with other key ontologies such as [NIFSTD](http://neuinfo.org/vocabularies/index.shtm), [OBI](http://obi-ontology.org/page/Main_Page), [ERO](https://code.google.com/p/eagle-i/), [NEMO](http://nemo.nic.uoregon.edu/wiki/NEMO), [GO](http://geneontology.org/), [PATO](https://code.google.com/p/pato/) and [Neuroelectro](http://www.neuroelectro.org/).
 
 ## Creating the ontology owl file:
 
-At first, we started working with the full version of OBI to guarantee the consistency of the term metadata schema. However, as the size of OBI is continuously growing and the model is getting more complex, it has become cumbersome to work with the full OBI ontology. 
+The first version of the OEN owl file, called [oen_obi.owl](https://github.com/G-Node/OEN/blob/classif/oen_obi.owl) imports the full version of OBI to guarantee the consistency of the term metadata schema. However, as the size of OBI is continuously growing and the model is getting more complex, it has become cumbersome to work with this first version of OEN. 
 
-In order to ease our development and make this work reusable by OBI, we created an OEN Terminology [oen_term.owl] (https://github.com/G-Node/OEN/blob/master/oen_term.owl) using the exact OBI metadata schema. For this purpose, we manually copied the main metadata fields in the latest OBI version into our owl document. 
-In addition, we imported the relevant OBI/BFO classes using the [OntoFox service] (http://ontofox.hegroup.org/index.php). 
-To import the terms, we created a unique Ontofox Input file, named [Ontofox_input](https://github.com/G-Node/OEN/blob/master/external-import/Ontofox_input). To simplify our approach
+To quick start our work, we created an OEN Terminology [oen_term.owl] (https://github.com/G-Node/OEN/blob/master/oen_term.owl) using the same exact OBI metadata schema. For this purpose, we manually copied the main metadata fields in the latest OBI version into our owl document. 
+In addition, we imported the relevant OBI/BFO classes using the [OntoFox service](http://ontofox.hegroup.org/index.php). The imported information only concern the term metadata. In latter version of the ontology, we will consider the relations and the exact OBI model.
+To import the terms, we created a unique Ontofox Input file, named [Ontofox_input](https://github.com/G-Node/OEN/blob/master/external-import/Ontofox_input). From this file, we can generate the owl file, named [external.owl](https://github.com/G-Node/OEN/blob/master/external-import/external.owl) containing the extracted terms which will be then imported into oen_term.
 
 ![OEN design workflow](https://github.com/G-Node/OEN/blob/classif/documentation/images/OEN_Workflow.png)
 ## Collecting relevant terms
@@ -45,8 +45,6 @@ Write directly into the oen_term owl file with list from csv and attribute autom
 All the new terms are automatically considered as subclasses of oen_0000000: unclassified terms.
 
 ## Classifying the terms
-
-## Defining the terms
 
 
 
