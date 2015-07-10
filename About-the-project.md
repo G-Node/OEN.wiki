@@ -34,6 +34,13 @@ To build such model, we will use as much as possible the relations used in OBI.
 
 _Figure 3: A preliminary model for the device branch (Moucek et al., 2014)_
 
+To support our approach, we are creating models to describe several use-cases. As first attempt, we modeled the metadata acquired in the EEGBase portal.  The EEGBase portal has been developed to store, manage, and share EEG/ERP data and the metadata related to different experiments (Measurement of driver’s attention, Classic oddball stimulation test).
+
+![driver's attention experimental set-up](https://github.com/G-Node/OEN/blob/classif/documentation/images/Virtual_drive_model.png)
+
+As first test, we developed a model to describe the driver’s attention experimental set-up used in experiments to test drivers’ attention during Monotonous Driving. The subject attention is tested with auditory stimuli. To model this setup we are using terms (labels/name in bold) from OBI (obi_xxxxxxx), NEMO (NEMO_xxxxxx), OEN (oen_xxxxxxx) and relations (dashed arrow, label and id) used in OBI or coming from the relation ontology.
+This model can be further extended with the description of each device characteristics. 
+
 ## The Neurophysiological Concepts branch
 
 The scope of the Neurophysiology concept branch is to provide a structured terminology to annotate the description of the experimental data with common neurophysiology terms such as “action potential”, “firing patterns”, …
