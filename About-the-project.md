@@ -18,11 +18,11 @@ As the scope of OEN is broad and multifaceted, the development of OEN has been s
 
 ## The device and methods branch
 
-![Figure 2: A preliminary model for the device branch](https://github.com/G-Node/OEN/blob/classif/documentation/images/Device_initial_model.png)
+![Figure 2: Extending the OBI model](https://github.com/G-Node/OEN/blob/classif/documentation/images/OBIextension.png)
 
 _Figure 2: blabla_
 
-![Figure 3: Extending the OBI model](https://github.com/G-Node/OEN/blob/classif/documentation/images/OBIextension.png)
+![Figure 3: A preliminary model for the device branch](https://github.com/G-Node/OEN/blob/classif/documentation/images/Device_initial_model.png)
 
 _Figure 3: blabla_
 
