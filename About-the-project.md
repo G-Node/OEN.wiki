@@ -18,6 +18,8 @@ As the scope of OEN is broad and multifaceted, the development of OEN has been s
 
 ## The device and methods branch
 
+The scope of this branch is to provide a structured terminology to annotate experimental metadata such as set-up description/configuration/ settings and the methodology used.
+
 ![Figure 2: Extending the OBI model](https://github.com/G-Node/OEN/blob/classif/documentation/images/OBIextension.png)
 
 _Figure 2: blabla_
@@ -27,6 +29,8 @@ _Figure 2: blabla_
 _Figure 3: blabla_
 
 ## The Neurophysiological Concepts branch
+
+The scope of the Neurophysiology concept branch is to provide a structured terminology to annotate the description of the experimental data with common neurophysiology terms such as “action potential”, “firing patterns”, …
 
 ![Figure 4: Neurophysiology concepts in Neurolex](https://github.com/G-Node/OEN/blob/classif/documentation/images/NEurolexPhys.png)
 
