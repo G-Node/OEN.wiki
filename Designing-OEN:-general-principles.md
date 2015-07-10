@@ -5,13 +5,19 @@ The development of OEN follows the [OBO Foundry principles](http://www.obofoundr
 The first version of the OEN owl file, called [oen_obi.owl](https://github.com/G-Node/OEN/blob/classif/oen_obi.owl) imports the full version of OBI to guarantee the consistency of the term metadata schema. However, as the size of OBI is continuously growing and the model is getting more complex, it has become cumbersome to work with this first version of OEN. 
 
 To quick start our work, we created an OEN Terminology [oen_term.owl] (https://github.com/G-Node/OEN/blob/master/oen_term.owl) using the same exact OBI metadata schema. For this purpose, we manually copied the main metadata fields in the latest OBI version into our owl document. 
-In addition, we imported the relevant OBI/BFO classes using the [OntoFox service](http://ontofox.hegroup.org/index.php). The imported information only concern the term metadata. In latter version of the ontology, we will consider the relations and the exact OBI model.
+In addition, we imported the relevant OBI/BFO classes using the [OntoFox service](http://ontofox.hegroup.org/index.php). The imported information for each term only concern the term's metadata. In latter version of the ontology, we will consider the relations and the exact OBI model.
 To import the terms, we created a unique Ontofox Input file, named [Ontofox_input](https://github.com/G-Node/OEN/blob/master/external-import/Ontofox_input). From this file, we can generate the owl file, named [external.owl](https://github.com/G-Node/OEN/blob/master/external-import/external.owl) containing the extracted terms which will be then imported into oen_term.
 
-![OEN design workflow](https://github.com/G-Node/OEN/blob/classif/documentation/images/OEN_Workflow.png)
-## Collecting relevant terms
+## Building the terminology
 
-The first phase of the design was the harvesting of terms/concepts from different resources and pull them into a spreadsheet. Terms were collected from various sources: NIF internal brainstorming, Neuroelectro.org, odML and Helmholtz. Terms from odML were manually extracted from the odML terminology. Terms from Helmholtz were also manually extracted from a version of the python code (link repo). Terms from Neuroelectro were manually imported as well. 
+
+
+![Figure 1: OEN design workflow](https://github.com/G-Node/OEN/blob/classif/documentation/images/OEN_Workflow.png)
+_Figure 1: _
+
+###1. Collecting relevant terms
+
+The first phase of the design was the harvesting of terms/concepts from different resources and pull them into a spreadsheet. Terms were collected from various sources: NIF internal brainstorming, [Neuroelectro.org](http://www.neuroelectro.org), the [odML terminologies](https://github.com/INCF/odml-terminologies) and [Helmholtz](https://github.com/apdavison/helmholtz). Terms from odML were manually extracted from the odML terminology. Terms from Helmholtz were also manually extracted from a version of the python code (link repo). Terms from Neuroelectro were manually imported as well. 
 Terms from odML and Helmholtz were then analyzed to disambiguate their label i.e. a "type" can be found in several parts of the odML terminology but will be related to different aspects e.g. experiment, microscope objective, recording, ... To account for this, we transformed the ambiguous label "type" by "experiment type", "microscope objective type",...
 
 In the second phase, we separated terms from Neurophysiological concepts from the terms related to devices and methods. As most of the Neurophysiological concepts will not find a exact equivalent in other ontologies, we chose to attribute them a oen id from a dedicated range "oen_00001000" to "oen_00001999". The new oen terms were then imported into Neurolex. The attribution of the id range allowed us to separate the development of the two branches.
@@ -19,7 +25,7 @@ As of now, there are 259 Neurophysiological concepts.
 
 The 692 terms describing devices were collected in a spreadsheet for mapping with terms in related ontologies.
 
-## Mapping term collection to relevant existing ontologies
+###2. Mapping term collection to relevant existing ontologies
 
 With such large number of terms, it becomes cumbersome to do such mapping manually. In order to ease the process, we developed [OntoMapper](https://github.com/G-Node/OEN/blob/classif/pyscripts/OntoMapper/ontomapper_main.py), a python script to automatically connect to the defined sparql endpoint (here Ontofox, Bioportal and Neurolex), format a query specific to each repositories to gather terms with the same label. This is done using a string comparison (REGEX). For composed words, we mapped for the whole word and its parts. All the results of these mapping are stored in a dedicated data model and can be exported in various csv files.
 As the number of Biomedical ontologies is large, we selected few ontologies of interest for this mapping: Neurolex, OBI, ERO and NEMO. 
@@ -29,7 +35,7 @@ This first sweep allowed to identify potential mappings. These mappings were the
 * terms to be imported from OBI, ERO and other relevant ontologies from the OBO foundry repository using the Ontofox services. 
 * terms to be created in oen.
 
-## Importing terms from existing ontologies
+###3. Importing terms from existing ontologies
 
 To import part of ontologies, we are using MIREOT (Courtot et al., ).To do that, we are using the service Ontofox which implements the recommandations developed by Melanie Courtot (cite Courtot).
 
@@ -39,12 +45,11 @@ Only import term metadata.
 
 Extend input file with list of mapped terms. Use superclasses to classify the imported terms. 
 
-## Create new OEN terms
+###4. Create new OEN terms
 For this, we created the [OntoWriter script](https://github.com/G-Node/OEN/blob/classif/pyscripts/OntoWriter/ontowriter_main.py)
 Write directly into the oen_term owl file with list from csv and attribute automatically oen_ids from "oen_0000001" to "oen_0000999". The set of value from oen_00001000 to oen_00001999" has been attributed to Neurophysiological Concepts. 
 All the new terms are automatically considered as subclasses of oen_0000000: unclassified terms.
 
-## Classifying the terms
-
+###5. Classifying the terms
 
 
