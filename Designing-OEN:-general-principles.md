@@ -8,6 +8,7 @@ In order to ease our development and make this work reusable by OBI, we created 
 In addition, we imported the relevant OBI/BFO classes using the [OntoFox service] (http://ontofox.hegroup.org/index.php). 
 To import the terms, we created a unique Ontofox Input file, named [Ontofox_input](https://github.com/G-Node/OEN/blob/master/external-import/Ontofox_input). To simplify our approach
 
+![OEN design workflow](https://github.com/G-Node/OEN/blob/classif/documentation/images/OEN_Workflow.png)
 ## Collecting relevant terms
 
 The first phase of the design was the harvesting of terms/concepts from different resources and pull them into a spreadsheet. Terms were collected from various sources: NIF internal brainstorming, Neuroelectro.org, odML and Helmholtz. Terms from odML were manually extracted from the odML terminology. Terms from Helmholtz were also manually extracted from a version of the python code (link repo). Terms from Neuroelectro were manually imported as well. 
