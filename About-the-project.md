@@ -20,13 +20,19 @@ As the scope of OEN is broad and multifaceted, the development of OEN has been s
 
 The scope of this branch is to provide a structured terminology to annotate experimental metadata such as set-up description/configuration/ settings and the methodology used.
 
+As the scopes of OEN device branch and the Ontology for Biomedical Investigation are largely overlapping, we are interacting with the OBI developers to extend the current OBI model for describing neurophysiological experiments, as proposed in figure 2 (see below). 
+
 ![Figure 2: Extending the OBI model](https://github.com/G-Node/OEN/blob/classif/documentation/images/OBIextension.png)
 
-_Figure 2: blabla_
+_Figure 2: Extending the OBI model._
+
+To guarantee that our work can be merged easily within OBI, we are developing OEN using the OBI metadata schema. 
+We are proposing a simple knowledge model linking the device to the experimental settings, using named class to represent complex device entities such as an electrophysiology set-up (Moucek et al., 2014, see figure 3 below). 
+To build such model, we will use as much as possible the relations used in OBI.
 
 ![Figure 3: A preliminary model for the device branch](https://github.com/G-Node/OEN/blob/classif/documentation/images/Device_initial_model.png)
 
-_Figure 3: blabla_
+_Figure 3: A preliminary model for the device branch (Moucek et al., 2014)_
 
 ## The Neurophysiological Concepts branch
 
