@@ -47,14 +47,23 @@ This model can be further extended with the description of each device character
 
 The scope of the Neurophysiology concept branch is to provide a structured terminology to annotate the description of the experimental data with common neurophysiology terms such as “action potential”, “firing patterns”, …
 
-![Figure 4: Neurophysiology concepts in Neurolex](https://github.com/G-Node/OEN/blob/classif/documentation/images/NEurolexPhys.png)
+Neuroelectro.org provides a list of terms describing electrophysiological and biophysical neuron characteristics (e.g., input resistance, spike amplitude, etc) that could be used by other initiative such the Neuron Registry (http://incfnrci.appspot.com/signin). To make these terms immediately available, we imported Neuroelectro.org terms into Neurolex, using OEN ids. 
 
-_Figure 4: blabla_
+![Figure 5: Neurophysiology concepts in Neurolex](https://github.com/G-Node/OEN/blob/classif/documentation/images/NEurolexPhys.png)
 
-![Figure 5: Querying the community](https://github.com/G-Node/OEN/blob/classif/documentation/images/Google_form.png)
+_Figure 5: Neurophysiology concepts in Neurolex_
 
-_Figure 5: blabla_
+Neuroscience concepts such as action potential or synaptic plasticity are multi-faceted. The definition of these terms and the related concepts may vary from a neuroscientist to another, depending on their methodological approach. Therefore the knowledge model to describe these concepts should be different (cf. Martone et al., 2012). 
 
-![Figure 6: Analyzing answers](https://github.com/G-Node/OEN/blob/classif/documentation/images/GoogleAnswers.png)
+In order to assess this variability, we created a test questionnaire for the community using Google documents. The focus of this questionnaire was the definition of the action potential. As of now, we have 9 contributions with diverse need for the knowledge model. 
+Increasing the outreach of this initiative should allow us to gather more inputs.
 
-_Figure 6: blabla_
+![Figure 6: Querying the community](https://github.com/G-Node/OEN/blob/classif/documentation/images/Google_form.png)
+
+_Figure 6: A questionnary to ask the community_
+
+
+![Figure 7: Analyzing answers](https://github.com/G-Node/OEN/blob/classif/documentation/images/GoogleAnswers.png)
+
+_Figure 7: Answers_
+
