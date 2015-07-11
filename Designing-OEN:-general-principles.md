@@ -4,7 +4,7 @@ The development of OEN follows the [OBO Foundry principles](http://www.obofoundr
 
 To start building the ontology, we created a dedicated namespace: http://purl.org/incf/ontology/ExperimentalNeurophysiology/oen_term.owl and a range of ids: oen_xxxxxxx (7digits).
 
-The first version of the OEN owl file, called [oen_obi.owl](https://github.com/G-Node/OEN/blob/classif/oen_obi.owl) imports the full version of OBI to guarantee the consistency of the term metadata schema. However, as the size of OBI is continuously growing and the model is getting more complex, it has become cumbersome to work with this first version of OEN. 
+The first version of the OEN owl file, called [oen_obi.owl](https://github.com/G-Node/OEN/blob/classif/oen_obi.owl) imports the full version of OBI to guarantee the consistency of the term metadata schema. However, as the size of OBI is continuously growing and the model is getting more complex, it is cumbersome to work with this first version of OEN. 
 
 To quick start our work, we created an OEN Terminology [oen_term.owl] (https://github.com/G-Node/OEN/blob/master/oen_term.owl) using the same exact OBI metadata schema. For this purpose, we manually copied the main metadata fields in the latest OBI version into our owl document. 
 In addition, we imported the relevant OBI/BFO classes using the [OntoFox service](http://ontofox.hegroup.org/index.php). The key superclasses that were selected are the following:
