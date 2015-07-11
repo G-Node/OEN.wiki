@@ -4,7 +4,7 @@ Semantic web technologies allow federating these different web-based resources a
 
 The goal of OEN is to propose such a unique controlled vocabulary, relying on existing biomedical and neuroscience ontologies, which will allow the annotation of these emerging resources and provide a framework for enhancing interoperability and exploit the full potential of Linked Data to build new scientific knowledge. 
 
-Experts from [G-Node] (www.g-node.org), the [INCF task force on standards for sharing of electrophysiology data] (www.incf.org/programs/datasharing/electrophysiology-task-force), [EEGBase](eegdatabase.kiv.zcu.cz/home.html), [NIF] (www.neuinfo.org), [Neuroelectro.org] (www.neurolectro.org) and e-Science Data Factory gathered into a dedicated workgroup with the aim to create a common terminology, called the Ontology for Experimental Neurophysiology (OEN), that could support the aggregation of data from different data sharing platforms.
+Experts from [G-Node] (www.g-node.org), the [INCF task force on standards for sharing of electrophysiology data] (www.incf.org/programs/datasharing/electrophysiology-task-force), [EEGBase](https://eegdatabase.kiv.zcu.cz/home-page;jsessionid=tijemwtj9eei?0), [NIF] (www.neuinfo.org), [Neuroelectro.org] (www.neurolectro.org) and e-Science Data Factory gathered into a dedicated workgroup with the aim to create a common terminology, called the Ontology for Experimental Neurophysiology (OEN), that could support the aggregation of data from different data sharing platforms.
 
 ![Figure 1: Using OEN to enrich the different aspects of Neurophysiology data: experimental context and neuroscientific content.](https://github.com/G-Node/OEN/blob/master/documentation/images/Summary_OEN_branch.jpg)
 
