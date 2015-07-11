@@ -5,9 +5,12 @@ The development of OEN follows the [OBO Foundry principles](http://www.obofoundr
 The first version of the OEN owl file, called [oen_obi.owl](https://github.com/G-Node/OEN/blob/classif/oen_obi.owl) imports the full version of OBI to guarantee the consistency of the term metadata schema. However, as the size of OBI is continuously growing and the model is getting more complex, it has become cumbersome to work with this first version of OEN. 
 
 To quick start our work, we created an OEN Terminology [oen_term.owl] (https://github.com/G-Node/OEN/blob/master/oen_term.owl) using the same exact OBI metadata schema. For this purpose, we manually copied the main metadata fields in the latest OBI version into our owl document. 
-In addition, we imported the relevant OBI/BFO classes using the [OntoFox service](http://ontofox.hegroup.org/index.php). The imported information for each term only concern the term's metadata. In latter version of the ontology, we will consider the relations and the exact OBI model.
+In addition, we imported the relevant OBI/BFO classes using the [OntoFox service](http://ontofox.hegroup.org/index.php). The key superclasses are "device", "device settings", ... to implement model (described in about the project - LINK)
+
+The imported information for each term only concern the term's metadata. In latter version of the ontology, we will consider the relations and the exact OBI model.
 To import the terms, we created a unique Ontofox Input file, named [Ontofox_input](https://github.com/G-Node/OEN/blob/master/external-import/Ontofox_input). From this file, we can generate the owl file, named [external.owl](https://github.com/G-Node/OEN/blob/master/external-import/external.owl) containing the extracted terms which will be then imported into oen_term.
 
+Import terms as subclass of thing. This can be modified with a short script to direct import into OBI. 
 ## Building the terminology
 
 The creation of the OEN terminology followed the simple iterative process described in figure 1 (see below). 
@@ -43,11 +46,10 @@ This first sweep allowed to identify potential mappings. These mappings were the
 
 ###4. Importing terms from existing ontologies
 
-To import part of ontologies, we are using MIREOT (Courtot et al., 2011) through the web service [Ontofox](http://ontofox.hegroup.org/). 
+To import parts of ontologies, we are using MIREOT (Courtot et al., 2011) through the web service [Ontofox](http://ontofox.hegroup.org/). 
 
-Create a unique input file with key superclasses from OBI and the base ontology BFO.The key superclasses are "device", "device settings", ... to implement model (described in about the project - LINK)
-Import terms as subclass of thing. This can be modified with a short script to direct import into OBI. 
-Only import term metadata. 
+We extended the Ontofox_input file with the terms to be imported and we classified them using the superclasses imported earlier (see Creating the oen owl file). To simplify the model, we only import the concepts metadata and not the relations and the full class hierarchy. As the project progresses, we will add the relations to import parts of the OBI model.
+
 
 Extend input file with list of mapped terms. Use superclasses to classify the imported terms. 
 
@@ -57,4 +59,3 @@ For this, we created the [OntoWriter script](https://github.com/G-Node/OEN/blob/
 All the new terms are automatically considered as subclasses of oen_0000000: unclassified terms.
 
 ###6. Classifying the terms
-
