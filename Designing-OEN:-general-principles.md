@@ -59,3 +59,6 @@ For this, we created the [OntoWriter script](https://github.com/G-Node/OEN/blob/
 All the new terms are automatically considered as subclasses of oen_0000000: unclassified terms.
 
 ###6. Classifying the terms
+
+Once the term were created, we re-organized them into the various superclasses we imported previously. 
+This step allowed to identify further possible mappings with ontologies like [PATO](http://wiki.obofoundry.org/wiki/index.php/PATO:Main_Page) and the [Unit Ontology](https://code.google.com/p/unit-ontology/)
