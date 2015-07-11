@@ -1,4 +1,4 @@
-Several projects in the Neuroinformatics community are currently developed or used to store electrophysiology data and metadata like [Carmen](https://portal.carmen.org.uk/), [Helmholtz](https://github.com/apdavison/helmholtz),[G-Node data portal ](http://g-node.github.io/g-node-portal/), [the INCF Data Space](http://www.incf.org/resources/data-space). 
+Several projects in the Neuroinformatics community are currently developed or used to store electrophysiology data and metadata like [Carmen](https://portal.carmen.org.uk/), [Helmholtz](https://github.com/apdavison/helmholtz),[G-Node data portal ](http://g-node.github.io/g-node-portal/), the [EEGBase](https://eegdatabase.kiv.zcu.cz/home-page;jsessionid=tijemwtj9eei?0), [CRCNS](https://crcns.org/) and [the INCF Data Space](http://www.incf.org/resources/data-space). 
 
 Semantic web technologies allow federating these different web-based resources around a common semantic model, namely an ontology. Analysis of existing Neuroscience and Biomedical ontological resources reveals a lack of terms for accurately and unambiguously describing electrophysiological data and metadata. With the development of different resources for sharing this particular type of data, the community needs controlled vocabularies to describe the different types of electrophysiology recording paradigms. 
 
@@ -66,4 +66,3 @@ _Figure 6: A questionnary to ask the community_
 ![Figure 7: Analyzing answers](https://github.com/G-Node/OEN/blob/classif/documentation/images/GoogleAnswers.png)
 
 _Figure 7: Answers_
-
