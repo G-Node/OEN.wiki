@@ -17,11 +17,12 @@ _Figure 1: _
 
 ###1. Collecting relevant terms
 
-The first phase of the design was the harvesting of terms/concepts from different resources and pull them into a spreadsheet. Terms were collected from various sources: NIF internal brainstorming, [Neuroelectro.org](http://www.neuroelectro.org), the [odML terminologies](https://github.com/INCF/odml-terminologies) and [Helmholtz](https://github.com/apdavison/helmholtz). Terms from odML were manually extracted from the odML terminology. Terms from Helmholtz were also manually extracted from a version of the python code (link repo). Terms from Neuroelectro were manually imported as well. 
-Terms from odML and Helmholtz were then analyzed to disambiguate their label i.e. a "type" can be found in several parts of the odML terminology but will be related to different aspects e.g. experiment, microscope objective, recording, ... To account for this, we transformed the ambiguous label "type" by "experiment type", "microscope objective type",...
+The first phase of the design was about harvesting of terms/concepts from different resources and pulling these concepts into a unique spreadsheet. Terms were manually collected from various sources: NIF internal brainstorming, [Neuroelectro.org](http://www.neuroelectro.org), the [odML terminologies](https://github.com/INCF/odml-terminologies), [Helmholtz](https://github.com/apdavison/helmholtz) and [EEGBase](https://eegdatabase.kiv.zcu.cz/home-page;jsessionid=tijemwtj9eei?0). 
 
 In the second phase, we separated terms from Neurophysiological concepts from the terms related to devices and methods. As most of the Neurophysiological concepts will not find a exact equivalent in other ontologies, we chose to attribute them a oen id from a dedicated range "oen_00001000" to "oen_00001999". The new oen terms were then imported into Neurolex. The attribution of the id range allowed us to separate the development of the two branches.
 As of now, there are 259 Neurophysiological concepts.
+
+Terms from odML and Helmholtz were then analyzed to disambiguate their label i.e. a "type" can be found in several parts of the odML terminology but will be related to different aspects e.g. experiment, microscope objective, recording, ... To account for this, we transformed the ambiguous label "type" by "experiment type", "microscope objective type",...
 
 The 692 terms describing devices were collected in a spreadsheet for mapping with terms in related ontologies.
 
@@ -51,5 +52,4 @@ Write directly into the oen_term owl file with list from csv and attribute autom
 All the new terms are automatically considered as subclasses of oen_0000000: unclassified terms.
 
 ###5. Classifying the terms
-
 
