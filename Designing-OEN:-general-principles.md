@@ -1,8 +1,8 @@
 The development of OEN follows the [OBO Foundry principles](http://www.obofoundry.org/crit.shtml) and is made in collaboration with other key ontologies such as [NIFSTD](http://neuinfo.org/vocabularies/index.shtm), [OBI](http://obi-ontology.org/page/Main_Page), [ERO](https://code.google.com/p/eagle-i/), [NEMO](http://nemo.nic.uoregon.edu/wiki/NEMO), [GO](http://geneontology.org/), [PATO](https://code.google.com/p/pato/) and [Neuroelectro](http://www.neuroelectro.org/).
 
-We created a dedicated namespace: http://purl.org/incf/ontology/ExperimentalNeurophysiology/oen_term.owl and a range of ids: oen_xxxxxxx (7digits).
-
 ## Creating the ontology owl file:
+
+To start building the ontology, we created a dedicated namespace: http://purl.org/incf/ontology/ExperimentalNeurophysiology/oen_term.owl and a range of ids: oen_xxxxxxx (7digits).
 
 The first version of the OEN owl file, called [oen_obi.owl](https://github.com/G-Node/OEN/blob/classif/oen_obi.owl) imports the full version of OBI to guarantee the consistency of the term metadata schema. However, as the size of OBI is continuously growing and the model is getting more complex, it has become cumbersome to work with this first version of OEN. 
 
