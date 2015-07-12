@@ -29,29 +29,42 @@ It relies on 3 main third party dependencies:
 
 **No need to install, bundled within OEN python tool suite.**
  
-## Setting up instructions
+## Getting the scripts
 
-Clone OEN repository on local machine:	 
-- Access https://github.com/G-Node/OEN using a web browser.
-- Select dev branch
-- Click Download ZIP
-- Extract files to disk on local machine using utility such as winrar.
+Clone OEN repository on local machine.
+ 
+* Command line
 
-![Cloning Github repository graphically](https://github.com/G-Node/OEN/blob/classif/documentation/images/Cloning_git.png)
+        git clone https://github.com/G-Node/OEN.git _"folder"_
 
-Run scripts from command line or using python IDLE:
+* Web interface
+	 
+   Access https://github.com/G-Node/OEN using a web browser.
+
+   Select master branch
+
+   Click Download ZIP
+
+   Extract files to disk on local machine.
+
+
+##Run scripts 
 
 * Command line:
 
           cd _"path"_/ontowriter_main.py
           _"pythonpath"_/python ontowriter_main.py
 		
-Output files should get created as script finishes running.
+     Output files should get created as script finishes running.
 
 * Python IDLE
 
 Make sure to use the version of IDLE that corresponds to your python 2.7 version.
+
 Start python IDLE (Integrated Development Environment)
+
 Open script of interest, e.g. ontowriter_main.py
+
 From “Run” menu select “Run Module”, or press F5
+
 Output files should get created as script finishes running.
