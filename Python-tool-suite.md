@@ -155,3 +155,55 @@ Similar to csvdict.csv, terms are listed in column A, however information for ea
 “post-splitting related” for results obtained that contained one or more of the words that constituted a compound term.
 
 ![Mapping Summary](https://github.com/G-Node/OEN/blob/classif/documentation/images/MappingSummary.png)
+
+##OntoWriter
+
+Append new classes to pre-existing OWL file.
+
+Each new class is allocated:
+	- an incremental oen identifier,
+	- one of the listed labels,
+	- corresponding dc:source annotation,
+	- direct superclass “unclassified term”.
+
+![OntoWriter Principles](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoWriter_principle.jpg)
+
+User can proceed with adequate modifications of files contained in the following folder:
+OEN > pyscripts > data > OntoWriter_data > OntoWriter_input
+The name of the file is:
+unmapped_terms.csv
+
+About which more information regarding its editing is provided below.
+
+unmapped_terms.csv
+column A, labels of terms to be included.
+column B, provenance information corresponding to each term, terminology of origin (e.g. odML terminilogy or Helmholtz, etc.), will provide content to the annotation property “dc:source”.
+User may modify, add or remove freely inside this pattern.
+
+![OntoWriter Terms](https://github.com/G-Node/OEN/blob/classif/documentation/images/unmapped_terms.png)
+
+Once unmapped_terms.csv has been edited to some satisfactory degree, and a copy of the owl file (named oen_term.owl) inside which terms should be included has been deposited alongside it in the OntoWriter_input folder, the including can be performed.
+
+This is achieved by running the following python script:
+ontowriter_main.py
+Located in the following folder:
+OEN > pyscripts > OntoWriter
+
+Provided the information contained in the csv and owl files is correctly formatted and can be exploited by the script, the script will be loading the graph of the ontology provided in the owl file, and appending to its text content the necessary information for creating a class for each term from the user-defined list sporting its name as label and attributing to this class a new unique identifying number within the oen namespace.
+
+The resulting ontology is provided as an owl file in the following folder:
+OEN > pyscripts > data > OntoWriter_data > OntoWriter_output
+The file has the following name:
+oen_term.owl
+
+This file can be used to perform further classification of the terms by opening it in an ontology editor such as Protégé.
+
+OntoWriter changes to oen_term.owl as seen in Protégé 5.0
+
+### BEFORE
+
+![OntoWriter input](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoWriter_input.png)
+
+### AFTER
+
+![OntoWriter output](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoWriter_output.png)
