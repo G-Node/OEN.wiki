@@ -4,10 +4,9 @@ The OEN python tool suite was developed and tested using Python 2.7.9
 
 It relies on 3 main third party dependencies:
 
-###1. SPARQLWrapper interface, release 1.6.4
-[https://github.com/RDFLib/sparqlwrapper/releases](https://github.com/RDFLib/sparqlwrapper/releases)
+###1. [SPARQLWrapper](https://github.com/RDFLib/sparqlwrapper/releases), release 1.6.4
 
-How to install? 
+**How to install? **
 * Download zip file
 * Extract the folder in your python environment in the folder _"pythonpath"_\Lib\site-packages
 * In command line:
@@ -26,9 +25,9 @@ How to install?
 	
 ###3. [OWLify](https://github.com/ngopal/OWLify) (version from the 24/12/2012)
 
-No need to install, bundled within OEN python tool suite.
+**No need to install, bundled within OEN python tool suite.**
  
-Setting up instructions
+## Setting up instructions
 
 Clone OEN repository on local machine:	 
 - Access https://github.com/G-Node/OEN using a web browser.
