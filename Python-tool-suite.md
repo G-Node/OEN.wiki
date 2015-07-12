@@ -68,3 +68,90 @@ Open script of interest, e.g. ontowriter_main.py
 From “Run” menu select “Run Module”, or press F5
 
 Output files should get created as script finishes running.
+
+## OntoMapper
+
+Generates files in which metadata available for a list of terms from a subset of ontologies is collected and organised, to assist in discriminating between terms that can be imported from other ontologies and those requiring de novo creation.
+
+![Figure 1: OntoMapper](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoMapper_principle.jpg)
+
+_Figure 1: Using OEN to enrich the different aspects of Neurophysiology data: experimental context and neuroscientific content._
+
+User-defined:
+	List of terms
+	Subset of ontologies
+	Metadata schema
+
+User can proceed with adequate modifications of files contained in the following folder:
+OEN > pyscripts > data > OntoMapper_data > OntoMapper_input
+The 2 files are:
+list_of_terms.csv
+ontology_metadata_schema.csv
+
+About which more information regarding their editing is provided below.
+ 
+list_of_terms.csv (no headers)
+column A, terms about which metadata will be queried from ontologies.
+column B, provenance information corresponding to each term, terminology of origin (e.g. odML terminilogy, Helmholtz, EEGbase, etc.), may be left empty.
+User may modify, add or remove freely inside this pattern.
+
+![List of terms](https://github.com/G-Node/OEN/blob/classif/documentation/images/list_of_terms.png)
+
+ontology_metadata_schema.csv (no headers)
+column A, row title providing indication of row content.
+rows 1-4, each columnar block of 4 rows refers to one of the ontologies to be queried against. The user may remove or add information in such columnar blocks of 4 rows so as to remove or add these and other ontologies from the list of ontologies to be queried from. Information fields to be completed are: 
+“ontology” specifying the name of each ontology of interest, 
+“endpoint” specifying the endpoint to be used,
+“prefixes” specifying the prefixes to be used, and 
+“from_uri” specifying the URI to be used.
+Note: in principle any ontology referenced in Ontobee or Bioportal could be included, however only those included in this demonstration were tested during development. No guarantee can yet be provided about including others.
+rows 4-.., constitute lists of annotation properties to be included in queries.
+“mandatory” reminder that the annotation properties label and id are to be queried for each term, since its hardcoded in the script, a row with this title is in principle not strictly necessary but retained for clarity of the purpose.
+“optional”, rows sporting this title indicate the annotation properties to be queried from each and all ontologies indistinctly. The user can add and remove annotation properties in these rows (one per cell), as well as add or remove rows with this title, to obtain the customised list of annotation properties to be included in queries.
+
+![Ontology metadata](https://github.com/G-Node/OEN/blob/classif/documentation/images/ontology_metadata_schema.png)
+
+Once list_of_terms.csv and ontology_metadata_schema.csv have been edited to some satisfactory degree, the queries can be performed.
+This is achieved by running the following python script:
+ontomapper_main.py
+Located in the following folder:
+OEN > pyscripts > OntoMapper
+
+Provided the information contained in the csv files is correctly formatted and can be exploited by the script, the script will be performing sparql queries including all indicated annotation properties against each ontology for every term from the user-defined list (as well as individual words from compound terms), and return 3 files reporting the results of all the queries.
+The contents of these files provide the user with an overview of the metadata attached to potentially pre-existing terms in the ontologies of interest. This allows informed decisions to be made about the opportunity for a particular term to eventually be imported from another ontology (when previous purpose and definition match the intended ones) or rather be created de novo.
+Terms created de novo can be included as unclassified terms via the use of the OntoWriter python script (see below).
+Terms to be imported can be retrieved in the form of an owl file called external.owl, later to be imported from within the owl file containing the unclassified terms, in order to provide some pre-existing structure to the upcoming classification. This is achieved via the use of a service such as that offered by the OntoFox website.
+
+The 3 files are generated in the following folder:
+OEN > pyscripts > data > OntoMapper_data > OntoMapper_output
+The 3 files have the following names:
+csvdict.csv
+MappingDashboard.csv
+MappingSummary.csv
+About which more information regarding their reporting is provided thereafter.
+
+csvdict.csv
+Most complete report of sparql query results.
+column A “term”, the particular label used to perform the sparql query, these are either terms from the custom list, or also individual words for those that were compound made of separate words.
+column B “property”, the annotation properties for which some content was retrieved from query in each ontology about a particular (col A) term.
+column C “content”, the corresponding content attached to the (col B) annotation property .
+column D “id”, potential identifier attached to (col C) content, used when the annotation property “related” was included in custom list.
+column E “definition” potential description attached to (col C) content, used when the annotation property “related” was included in custom list.
+
+![csvdict](https://github.com/G-Node/OEN/blob/classif/documentation/images/csvdict.png)
+
+MappingDashboard.csv
+More compact report of sparql query results than csvdict.csv.
+Similar to csvdict.csv, terms are listed in column A, however all the information collected by sparql queries for each term is displayed on a single row. For each type of annotation property included, the number of hits is indicated in one column, and the actual corresponding content in the column next to it. It is advised to increase the height of the formula bar in Excel to optimise data visualisation.
+
+ ![Mapping Dashboard](https://github.com/G-Node/OEN/blob/classif/documentation/images/MappingDashboard.png)
+
+MappingSummary.csv
+Most compact report of sparql query results.
+Similar to csvdict.csv, terms are listed in column A, however information for each term is displayed on a single row, and chiefly reports the number of results obtained in the sparql query for a particular category. Categories include: 
+“direct mapping” for results with the exact label used in the query i.e. col A term, 
+“post-splitting mapping” for results obtained matching exactly one or more of the words that constituted a compound term, 
+“related terms” for results obtained that contained the label in col A, and 
+“post-splitting related” for results obtained that contained one or more of the words that constituted a compound term.
+
+![Mapping Summary](https://github.com/G-Node/OEN/blob/classif/documentation/images/MappingSummary.png)
