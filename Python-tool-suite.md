@@ -210,3 +210,32 @@ OntoWriter changes to oen_term.owl as seen in Protégé 5.0
 
 ##NeurolExporter
 
+Creates a csv file of the information contained in an RDF/XML owl file according to some neurolex-specific formatting.
+First the neurolex-specific formatting needs inspecting, this is achieved by opening the file contained in the following folder:
+OEN > pyscripts > data > NeurolexPorter_data > NeurolexPorter_input
+The name of the file is:
+oen_ConceptBranch.csv
+About which more information is provided thereafter.
+
+oen_ConceptBranch.csv
+The contents of the first row of this file are used as a template to determine the headers to be used in the csv file that is planned to include the owl contents.
+
+![OEN in Neurolex](https://github.com/G-Node/OEN/blob/classif/documentation/images/oen_ConceptBranch.png)
+
+In principle, since oen_ConceptBranch.csv is obtained directly from the neurolex website, no amount of editing should be necessary before so using its formatting as template for generating our own csv file.
+Once a copy of the owl file (named oen_term.owl), the contents of which are to be exported to a new csv file, has been deposited alongside oen_ConceptBranch.csv in the NeurolexPorter_input folder, the exporting can be performed.
+
+This is achieved by running the following python script:
+neurolexporter_main.py
+Located in the following folder:
+OEN > pyscripts > NeurolexPorter
+
+Provided the information contained in the csv and owl files is correctly formatted and can be exploited by the script, the script will be loading the graph of the ontology provided in the owl file, and appending to a new csv file for each class a new row containing the contents of the corresponding annotation properties under each of the neurolex-specific template headers.
+
+The resulting file is provided in the following folder:
+OEN > pyscripts > data > NeurolexPorter_data > NeurolexPorter_output
+The file has the following name:
+oen_DeviceAndMethodBranch.csv
+
+This file is intended to ease the process of importing the OEN terminology within the neurolex namespace.
+
