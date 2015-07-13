@@ -75,42 +75,52 @@ OntoMapper is a python script that connects to different SPARQL endpoint to map 
 
 ![Figure 1: OntoMapper](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoMapper_principle.jpg)
 
-_Figure 1: Using OEN to enrich the different aspects of Neurophysiology data: experimental context and neuroscientific content._
+_Figure 1: OntoMapper: mapping terms to biomedical ontologies._
 
 As [input](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_input), OntoMapper takes a csv file containing a list of terms (see below, list of terms.csv) and a file defining the target ontologies and the associated term metadata (see below, ontology_metadata_schema.csv). Using these information, OntoMapper creates the related SPARQL query and gather the json result into a dedicated data model. This data is then exported into csv files that are described below and can be found [here](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_output). 
 
-OntoMapper can be used to map any list of terms with any biomedical ontologies as long as they can be accessed using Bioportal SPARQL endpoint, Ontofox SPARQL endpoint or Neurolex SPARQL endpoint. If you wish to use another endpoint, you will have to update the ontology_metadata_schema.csv file and the functions generated the SPARQL queries to take into account the specific requirements/formats of the new endpoint.
+OntoMapper can be used to map any list of terms with any biomedical ontologies as long as they can be accessed using Bioportal SPARQL endpoint, Ontofox SPARQL endpoint or Neurolex SPARQL endpoint. 
 
+If you wish to use another endpoint, you will have to update the ontology_metadata_schema.csv file and the functions generated the SPARQL queries to take into account the specific requirements/formats of the new endpoint.
 
-list_of_terms.csv (no headers)
-column A, human readable label of the term which will compared to the content of the other ontologies
-column B, provenance information corresponding to each term, terminology of origin (e.g. odML terminilogy, Helmholtz, EEGbase, etc.), may be left empty.
+**list_of_terms.csv (no headers)**
+
+_column A_, human readable label of the term which will compared to the content of the other ontologies
+
+_column B_, provenance information corresponding to each term, terminology of origin (e.g. odML terminilogy, Helmholtz, EEGbase, etc.), may be left empty.
+
 User may modify, add or remove freely inside this pattern.
 
-![List of terms](https://github.com/G-Node/OEN/blob/classif/documentation/images/list_of_terms.png)
+![Figure 2: List of terms](https://github.com/G-Node/OEN/blob/classif/documentation/images/list_of_terms.png)
 
-ontology_metadata_schema.csv (no headers)
-column A, row title providing indication of row content.
-rows 1-4, each columnar block of 4 rows refers to one of the ontologies to be queried against. The user may remove or add information in such columnar blocks of 4 rows so as to remove or add these and other ontologies from the list of ontologies to be queried from. Information fields to be completed are: 
-*“ontology” specifying the name of each ontology of interest, 
-*“endpoint” specifying the endpoint to be used,
-*“prefixes” specifying the prefixes to be used, and 
-*“from_uri” specifying the URI to be used.
+_Figure 2: OntoMapper input: list of terms._
 
-__**Note**__: in principle any ontology referenced in Ontobee or Bioportal could be included, however only those included in this demonstration were tested during development. No guarantee can yet be provided about including others.
+**ontology_metadata_schema.csv (no headers)**
 
-rows 4-.., constitute lists of annotation properties to be included in queries.
+_column A_, row title providing indication of row content.
+
+_rows 1-4_, each columnar block of 4 rows refers to one of the ontologies to be queried against. The user may remove or add information in such columnar blocks of 4 rows so as to remove or add these and other ontologies from the list of ontologies to be queried from. Information fields to be completed are: 
+
+* “ontology” specifying the name of each ontology of interest, 
+* “endpoint” specifying the endpoint to be used,
+* “prefixes” specifying the prefixes to be used, and 
+* “from_uri” specifying the URI to be used.
+
+**Note**: 
+
+in principle any ontology referenced in Ontobee or Bioportal could be included, however only those included in this demonstration were tested during development. No guarantee can yet be provided about including others.
+
+_"rows 4-.."_, constitute lists of annotation properties to be included in queries.
 
 _“mandatory”_ reminder that the annotation properties label and id are to be queried for each term, since its hardcoded in the script, a row with this title is in principle not strictly necessary but retained for clarity of the purpose.
+
 _“optional”_, rows sporting this title indicate the annotation properties to be queried from each and all ontologies indistinctly. The user can add and remove annotation properties in these rows (one per cell), as well as add or remove rows with this title, to obtain the customised list of annotation properties to be included in queries.
 
-![Ontology metadata](https://github.com/G-Node/OEN/blob/classif/documentation/images/ontology_metadata_schema.png)
+![Figure 3: Ontology metadata](https://github.com/G-Node/OEN/blob/classif/documentation/images/ontology_metadata_schema.png)
 
-Once list_of_terms.csv and ontology_metadata_schema.csv have been edited to some satisfactory degree, the queries can be performed.
-This is achieved by running the following python script:
-ontomapper_main.py
-Located in the following folder:
-OEN > pyscripts > OntoMapper
+_Figure 3: OntoMapper input: Ontology information._
+
+Once list_of_terms.csv and ontology_metadata_schema.csv have been edited to some satisfactory degree, the queries can be performed. This is achieved by running the following python script: [ontomapper_main.py](https://github.com/G-Node/OEN/blob/classif/pyscripts/OntoMapper/ontomapper_main.py)
 
 Provided the information contained in the csv files is correctly formatted and can be exploited by the script, the script will be performing sparql queries including all indicated annotation properties against each ontology for every term from the user-defined list (as well as individual words from compound terms), and return 3 files reporting the results of all the queries.
 The contents of these files provide the user with an overview of the metadata attached to potentially pre-existing terms in the ontologies of interest. This allows informed decisions to be made about the opportunity for a particular term to eventually be imported from another ontology (when previous purpose and definition match the intended ones) or rather be created de novo.
