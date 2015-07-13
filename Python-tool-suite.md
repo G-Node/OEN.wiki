@@ -123,35 +123,36 @@ _Figure 3: OntoMapper input: Ontology information._
 Once list_of_terms.csv and ontology_metadata_schema.csv have been edited to some satisfactory degree, the queries can be performed. This is achieved by running the following python script: [ontomapper_main.py](https://github.com/G-Node/OEN/blob/classif/pyscripts/OntoMapper/ontomapper_main.py)
 
 Provided the information contained in the csv files is correctly formatted and can be exploited by the script, the script will be performing sparql queries including all indicated annotation properties against each ontology for every term from the user-defined list (as well as individual words from compound terms), and return 3 files reporting the results of all the queries.
+
 The contents of these files provide the user with an overview of the metadata attached to potentially pre-existing terms in the ontologies of interest. This allows informed decisions to be made about the opportunity for a particular term to eventually be imported from another ontology (when previous purpose and definition match the intended ones) or rather be created de novo.
+
 Terms created de novo can be included as unclassified terms via the use of the OntoWriter python script (see below).
 Terms to be imported can be retrieved in the form of an owl file called external.owl, later to be imported from within the owl file containing the unclassified terms, in order to provide some pre-existing structure to the upcoming classification. This is achieved via the use of a service such as that offered by the OntoFox website.
 
-The 3 files are generated in the following folder:
-OEN > pyscripts > data > OntoMapper_data > OntoMapper_output
-The 3 files have the following names:
-csvdict.csv
-MappingDashboard.csv
-MappingSummary.csv
-About which more information regarding their reporting is provided thereafter.
+**csvdict.csv**
 
-csvdict.csv
 Most complete report of sparql query results.
-column A “term”, the particular label used to perform the sparql query, these are either terms from the custom list, or also individual words for those that were compound made of separate words.
-column B “property”, the annotation properties for which some content was retrieved from query in each ontology about a particular (col A) term.
-column C “content”, the corresponding content attached to the (col B) annotation property .
-column D “id”, potential identifier attached to (col C) content, used when the annotation property “related” was included in custom list.
-column E “definition” potential description attached to (col C) content, used when the annotation property “related” was included in custom list.
+_column A “term”_, the particular label used to perform the sparql query, these are either terms from the custom list, or also individual words for those that were compound made of separate words.
+_column B “property”_, the annotation properties for which some content was retrieved from query in each ontology about a particular (col A) term.
+_column C “content”_, the corresponding content attached to the (col B) annotation property .
+_column D “id”_, potential identifier attached to (col C) content, used when the annotation property “related” was included in custom list.
+_column E “definition”_ potential description attached to (col C) content, used when the annotation property “related” was included in custom list.
 
-![csvdict](https://github.com/G-Node/OEN/blob/classif/documentation/images/csvdict.png)
+![Figure 4: csvdict](https://github.com/G-Node/OEN/blob/classif/documentation/images/csvdict.png)
 
-MappingDashboard.csv
+_Figure 4: OntoMapper input: Ontology information._
+
+**MappingDashboard.csv**
+
 More compact report of sparql query results than csvdict.csv.
 Similar to csvdict.csv, terms are listed in column A, however all the information collected by sparql queries for each term is displayed on a single row. For each type of annotation property included, the number of hits is indicated in one column, and the actual corresponding content in the column next to it. It is advised to increase the height of the formula bar in Excel to optimise data visualisation.
 
- ![Mapping Dashboard](https://github.com/G-Node/OEN/blob/classif/documentation/images/MappingDashboard.png)
+ ![Figure 5: Mapping Dashboard](https://github.com/G-Node/OEN/blob/classif/documentation/images/MappingDashboard.png)
 
-MappingSummary.csv
+_Figure 5: OntoMapper input: Ontology information._
+
+**MappingSummary.csv**
+
 Most compact report of sparql query results.
 Similar to csvdict.csv, terms are listed in column A, however information for each term is displayed on a single row, and chiefly reports the number of results obtained in the sparql query for a particular category. Categories include: 
 “direct mapping” for results with the exact label used in the query i.e. col A term, 
@@ -159,7 +160,9 @@ Similar to csvdict.csv, terms are listed in column A, however information for ea
 “related terms” for results obtained that contained the label in col A, and 
 “post-splitting related” for results obtained that contained one or more of the words that constituted a compound term.
 
-![Mapping Summary](https://github.com/G-Node/OEN/blob/classif/documentation/images/MappingSummary.png)
+![Figure 6: Mapping Summary](https://github.com/G-Node/OEN/blob/classif/documentation/images/MappingSummary.png)
+
+_Figure 6: OntoMapper input: Ontology information._
 
 ##OntoWriter
 
