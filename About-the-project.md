@@ -22,7 +22,7 @@ The scope of this branch is to provide a structured terminology to annotate expe
 
 As the scopes of OEN device branch and the Ontology for Biomedical Investigation are largely overlapping, we are interacting with the OBI developers to extend the current OBI model for describing neurophysiological experiments, as proposed in figure 2 (see below). 
 
-![Figure 2: Extending the OBI model](https://github.com/G-Node/OEN/blob/classif/documentation/images/OBIextension.png)
+![Figure 2: Extending the OBI model](https://github.com/G-Node/OEN/blob/master/documentation/images/OBIextension.png)
 
 _Figure 2: Extending the OBI model._
 
@@ -30,13 +30,13 @@ To guarantee that our work can be merged easily within OBI, we are developing OE
 We are proposing a simple knowledge model linking the device to the experimental settings, using named class to represent complex device entities such as an electrophysiology set-up (Moucek et al., 2014, see figure 3 below). 
 To build such model, we will use as much as possible the relations used in OBI.
 
-![Figure 3: A preliminary model for the device branch](https://github.com/G-Node/OEN/blob/classif/documentation/images/Device_initial_model.png)
+![Figure 3: A preliminary model for the device branch](https://github.com/G-Node/OEN/blob/master/documentation/images/Device_initial_model.png)
 
 _Figure 3: A preliminary model for the device branch (Moucek et al., 2014)_
 
 To support our approach, we are creating models to describe several use-cases. As first attempt, we modeled the metadata acquired in the EEGBase portal.  The EEGBase portal has been developed to store, manage, and share EEG/ERP data and the metadata related to different experiments (Measurement of driver’s attention, Classic oddball stimulation test).
 
-![Figure 4: driver's attention experimental set-up](https://github.com/G-Node/OEN/blob/classif/documentation/images/Virtual_drive_model.png)
+![Figure 4: driver's attention experimental set-up](https://github.com/G-Node/OEN/blob/master/documentation/images/Virtual_drive_model.png)
 
 _Figure 4: A model for the driver's attention experimental set-up (Moucek et al., 2014)_
 
@@ -49,7 +49,7 @@ The scope of the Neurophysiology concept branch is to provide a structured termi
 
 Neuroelectro.org provides a list of terms describing electrophysiological and biophysical neuron characteristics (e.g., input resistance, spike amplitude, etc) that could be used by other initiative such the Neuron Registry (http://incfnrci.appspot.com/signin). To make these terms immediately available, we imported Neuroelectro.org terms into Neurolex, using OEN ids. 
 
-![Figure 5: Neurophysiology concepts in Neurolex](https://github.com/G-Node/OEN/blob/classif/documentation/images/NEurolexPhys.png)
+![Figure 5: Neurophysiology concepts in Neurolex](https://github.com/G-Node/OEN/blob/master/documentation/images/NEurolexPhys.png)
 
 _Figure 5: Neurophysiology concepts in Neurolex_
 
@@ -58,11 +58,11 @@ Neuroscience concepts such as action potential or synaptic plasticity are multi-
 In order to assess this variability, we created a test questionnaire for the community using Google documents. The focus of this questionnaire was the definition of the action potential. As of now, we have 9 contributions with diverse need for the knowledge model. 
 Increasing the outreach of this initiative should allow us to gather more inputs.
 
-![Figure 6: Querying the community](https://github.com/G-Node/OEN/blob/classif/documentation/images/Google_form.png)
+![Figure 6: Querying the community](https://github.com/G-Node/OEN/blob/master/documentation/images/Google_form.png)
 
 _Figure 6: A questionnary to ask the community_
 
 
-![Figure 7: Analyzing answers](https://github.com/G-Node/OEN/blob/classif/documentation/images/GoogleAnswers.png)
+![Figure 7: Analyzing answers](https://github.com/G-Node/OEN/blob/master/documentation/images/GoogleAnswers.png)
 
 _Figure 7: Answers_
