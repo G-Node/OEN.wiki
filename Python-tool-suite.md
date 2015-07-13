@@ -77,7 +77,12 @@ OntoMapper is a python script that connects to different SPARQL endpoint to map 
 
 _Figure 1: OntoMapper: mapping terms to biomedical ontologies._
 
-As [input](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_input), OntoMapper takes a csv file containing a list of terms (see below, list of terms.csv) and a file defining the target ontologies and the associated term metadata (see below, ontology_metadata_schema.csv). Using these information, OntoMapper creates the related SPARQL query and gather the json result into a dedicated data model. This data is then exported into csv files that are described below and can be found [here](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_output). 
+As [input](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_input), OntoMapper takes two csv files: 
+
+*list of terms.csv containing a list of terms to be mapped (see below)
+*ontology_metadata_schema.csv, a file defining the target ontologies and the associated term metadata (see below).
+
+Using these information, OntoMapper creates the related SPARQL query and gather the json result into a dedicated data model. This data is then exported into csv files that are described below and can be found [here](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_output). 
 
 OntoMapper can be used to map any list of terms with any biomedical ontologies as long as they can be accessed using Bioportal SPARQL endpoint, Ontofox SPARQL endpoint or Neurolex SPARQL endpoint. 
 
