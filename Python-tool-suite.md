@@ -71,29 +71,19 @@ Output files should get created as script finishes running.
 
 ## OntoMapper
 
-OntoMapper is a python script that connects to different SPARQL endpoint to map a list of terms against different  biomedical ontologies and return potential mappings. 
-
-As input, OntoMapper takes a csv file containing a list of terms (see below, list of terms.csv) and a file Generates files in which metadata available for a list of terms from a subset of ontologies is collected and organised, to assist in discriminating between terms that can be imported from other ontologies and those requiring de novo creation.
+OntoMapper is a python script that connects to different SPARQL endpoint to map a list of terms against different  biomedical ontologies and return potential mappings (see figure 1 below). 
 
 ![Figure 1: OntoMapper](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoMapper_principle.jpg)
 
 _Figure 1: Using OEN to enrich the different aspects of Neurophysiology data: experimental context and neuroscientific content._
 
-User-defined:
-	List of terms
-	Subset of ontologies
-	Metadata schema
+As [input](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_input), OntoMapper takes a csv file containing a list of terms (see below, list of terms.csv) and a file defining the target ontologies and the associated term metadata (see below, ontology_metadata_schema.csv). Using these information, OntoMapper creates the related SPARQL query and gather the json result into a dedicated data model. This data is then exported into csv files that are described below and can be found [here](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_output). 
 
-User can proceed with adequate modifications of files contained in the following folder:
-OEN > pyscripts > data > OntoMapper_data > OntoMapper_input
-The 2 files are:
-list_of_terms.csv
-ontology_metadata_schema.csv
+OntoMapper can be used to map any list of terms with any biomedical ontologies as long as they can be accessed using Bioportal SPARQL endpoint, Ontofox SPARQL endpoint or Neurolex SPARQL endpoint. If you wish to use another endpoint, you will have to update the ontology_metadata_schema.csv file and the functions generated the SPARQL queries to take into account the specific requirements/formats of the new endpoint.
 
-About which more information regarding their editing is provided below.
- 
+
 list_of_terms.csv (no headers)
-column A, terms about which metadata will be queried from ontologies.
+column A, human readable label of the term which will compared to the content of the other ontologies
 column B, provenance information corresponding to each term, terminology of origin (e.g. odML terminilogy, Helmholtz, EEGbase, etc.), may be left empty.
 User may modify, add or remove freely inside this pattern.
 
@@ -102,14 +92,17 @@ User may modify, add or remove freely inside this pattern.
 ontology_metadata_schema.csv (no headers)
 column A, row title providing indication of row content.
 rows 1-4, each columnar block of 4 rows refers to one of the ontologies to be queried against. The user may remove or add information in such columnar blocks of 4 rows so as to remove or add these and other ontologies from the list of ontologies to be queried from. Information fields to be completed are: 
-“ontology” specifying the name of each ontology of interest, 
-“endpoint” specifying the endpoint to be used,
-“prefixes” specifying the prefixes to be used, and 
-“from_uri” specifying the URI to be used.
-Note: in principle any ontology referenced in Ontobee or Bioportal could be included, however only those included in this demonstration were tested during development. No guarantee can yet be provided about including others.
+*“ontology” specifying the name of each ontology of interest, 
+*“endpoint” specifying the endpoint to be used,
+*“prefixes” specifying the prefixes to be used, and 
+*“from_uri” specifying the URI to be used.
+
+__**Note**__: in principle any ontology referenced in Ontobee or Bioportal could be included, however only those included in this demonstration were tested during development. No guarantee can yet be provided about including others.
+
 rows 4-.., constitute lists of annotation properties to be included in queries.
-“mandatory” reminder that the annotation properties label and id are to be queried for each term, since its hardcoded in the script, a row with this title is in principle not strictly necessary but retained for clarity of the purpose.
-“optional”, rows sporting this title indicate the annotation properties to be queried from each and all ontologies indistinctly. The user can add and remove annotation properties in these rows (one per cell), as well as add or remove rows with this title, to obtain the customised list of annotation properties to be included in queries.
+
+_“mandatory”_ reminder that the annotation properties label and id are to be queried for each term, since its hardcoded in the script, a row with this title is in principle not strictly necessary but retained for clarity of the purpose.
+_“optional”_, rows sporting this title indicate the annotation properties to be queried from each and all ontologies indistinctly. The user can add and remove annotation properties in these rows (one per cell), as well as add or remove rows with this title, to obtain the customised list of annotation properties to be included in queries.
 
 ![Ontology metadata](https://github.com/G-Node/OEN/blob/classif/documentation/images/ontology_metadata_schema.png)
 
@@ -240,4 +233,3 @@ The file has the following name:
 oen_DeviceAndMethodBranch.csv
 
 This file is intended to ease the process of importing the OEN terminology within the neurolex namespace.
-
