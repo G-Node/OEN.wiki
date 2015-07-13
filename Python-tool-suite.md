@@ -73,16 +73,16 @@ Output files should get created as script finishes running.
 
 OntoMapper is a python script that connects to different SPARQL endpoint to map a list of terms against different  biomedical ontologies and return potential mappings (see figure 1 below). 
 
-![Figure 1: OntoMapper](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoMapper_principle.jpg)
+![Figure 1: OntoMapper](https://github.com/G-Node/OEN/blob/master/documentation/images/OntoMapper_principle.jpg)
 
 _Figure 1: OntoMapper: mapping terms to biomedical ontologies._
 
-As [input](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_input), OntoMapper takes two csv files: 
+As [input](https://github.com/G-Node/OEN/tree/master/pyscripts/data/OntoMapper_data/OntoMapper_input), OntoMapper takes two csv files: 
 
 * **list of terms.csv** containing a list of terms to be mapped (see below)
 * **ontology_metadata_schema.csv**, a file defining the target ontologies and the associated term metadata (see below).
 
-Using these information, OntoMapper creates the related SPARQL query and gather the json result into a dedicated data model. This data is then exported into csv files that are described below and can be found [here](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_output). 
+Using these information, OntoMapper creates the related SPARQL query and gather the json result into a dedicated data model. This data is then exported into csv files that are described below and can be found [here](https://github.com/G-Node/OEN/tree/master/pyscripts/data/OntoMapper_data/OntoMapper_output). 
 
 OntoMapper can be used to map any list of terms with any biomedical ontologies as long as they can be accessed using Bioportal SPARQL endpoint, Ontofox SPARQL endpoint or Neurolex SPARQL endpoint. 
 
@@ -92,11 +92,11 @@ If you wish to use another endpoint, you will have to update the ontology_metada
 
 _column A_, human readable label of the term which will compared to the content of the other ontologies
 
-_column B_, provenance information corresponding to each term, terminology of origin (e.g. odML terminilogy, Helmholtz, EEGbase, etc.), may be left empty.
+_column B_, provenance information corresponding to each term, terminology of origin (e.g. odML terminology, Helmholtz, EEGbase, etc.), may be left empty.
 
 User may modify, add or remove freely inside this pattern.
 
-![Figure 2: List of terms](https://github.com/G-Node/OEN/blob/classif/documentation/images/list_of_terms.png)
+![Figure 2: List of terms](https://github.com/G-Node/OEN/blob/master/documentation/images/list_of_terms.png)
 
 _Figure 2: OntoMapper input: list of terms._
 
@@ -121,11 +121,11 @@ _“mandatory”_ reminder that the annotation properties label and id are to be
 
 _“optional”_, rows sporting this title indicate the annotation properties to be queried from each and all ontologies indistinctly. The user can add and remove annotation properties in these rows (one per cell), as well as add or remove rows with this title, to obtain the customised list of annotation properties to be included in queries.
 
-![Figure 3: Ontology metadata](https://github.com/G-Node/OEN/blob/classif/documentation/images/ontology_metadata_schema.png)
+![Figure 3: Ontology metadata](https://github.com/G-Node/OEN/blob/master/documentation/images/ontology_metadata_schema.png)
 
 _Figure 3: OntoMapper input: Ontology information._
 
-Once list_of_terms.csv and ontology_metadata_schema.csv have been edited to some satisfactory degree, the queries can be performed. This is achieved by running the following python script: [ontomapper_main.py](https://github.com/G-Node/OEN/blob/classif/pyscripts/OntoMapper/ontomapper_main.py)
+Once list_of_terms.csv and ontology_metadata_schema.csv have been edited to some satisfactory degree, the queries can be performed. This is achieved by running the following python script: [ontomapper_main.py](https://github.com/G-Node/OEN/blob/master/pyscripts/OntoMapper/ontomapper_main.py)
 
 Provided the information contained in the csv files is correctly formatted and can be exploited by the script, the script will be performing sparql queries including all indicated annotation properties against each ontology for every term from the user-defined list (as well as individual words from compound terms), and return 3 files reporting the results of all the queries.
 
@@ -148,7 +148,7 @@ _column D “id”_, potential identifier attached to (col C) content, used when
 
 _column E “definition”_ potential description attached to (col C) content, used when the annotation property “related” was included in custom list.
 
-![Figure 4: csvdict](https://github.com/G-Node/OEN/blob/classif/documentation/images/csvdict.png)
+![Figure 4: csvdict](https://github.com/G-Node/OEN/blob/master/documentation/images/csvdict.png)
 
 _Figure 4: OntoMapper output: csvdict._
 
@@ -157,7 +157,7 @@ _Figure 4: OntoMapper output: csvdict._
 More compact report of sparql query results than csvdict.csv.
 Similar to csvdict.csv, terms are listed in column A, however all the information collected by sparql queries for each term is displayed on a single row. For each type of annotation property included, the number of hits is indicated in one column, and the actual corresponding content in the column next to it. It is advised to increase the height of the formula bar in Excel to optimise data visualisation.
 
- ![Figure 5: Mapping Dashboard](https://github.com/G-Node/OEN/blob/classif/documentation/images/MappingDashboard.png)
+ ![Figure 5: Mapping Dashboard](https://github.com/G-Node/OEN/blob/master/documentation/images/MappingDashboard.png)
 
 _Figure 5: OntoMapper output: Mapping Dashboard._
 
@@ -170,7 +170,7 @@ Similar to csvdict.csv, terms are listed in column A, however information for ea
 “related terms” for results obtained that contained the label in col A, and 
 “post-splitting related” for results obtained that contained one or more of the words that constituted a compound term.
 
-![Figure 6: Mapping Summary](https://github.com/G-Node/OEN/blob/classif/documentation/images/MappingSummary.png)
+![Figure 6: Mapping Summary](https://github.com/G-Node/OEN/blob/master/documentation/images/MappingSummary.png)
 
 _Figure 6: OntoMapper output: Mapping Summary._
 
@@ -178,7 +178,7 @@ _Figure 6: OntoMapper output: Mapping Summary._
 
 OntoWriter is a python script that appends new classes into a pre-existing OWL file. The script loads the OWL file and then write the additional RDF/XML content.
 
-![OntoWriter Principles](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoWriter_principle.jpg)
+![OntoWriter Principles](https://github.com/G-Node/OEN/blob/master/documentation/images/OntoWriter_principle.jpg)
 
 _Figure 7: OntoWriter: General principle._
 
@@ -197,7 +197,7 @@ _column B_, provenance information corresponding to each term, terminology of or
 
 User may modify, add or remove freely inside this pattern.
 
-![OntoWriter Terms](https://github.com/G-Node/OEN/blob/classif/documentation/images/unmapped_terms.png)
+![OntoWriter Terms](https://github.com/G-Node/OEN/blob/master/documentation/images/unmapped_terms.png)
 _Figure 8: OntoWriter: Input._
 
 Once unmapped_terms.csv has been edited to some satisfactory degree, and a copy of the owl file (named oen_term.owl) inside which terms should be included has been deposited alongside it in the OntoWriter_input folder, the including can be performed.
@@ -220,11 +220,11 @@ OntoWriter changes to oen_term.owl as seen in Protégé 5.0
 
 ### BEFORE
 
-![OntoWriter input](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoWriter_input.png)
+![OntoWriter input](https://github.com/G-Node/OEN/blob/master/documentation/images/OntoWriter_input.png)
 
 ### AFTER
 
-![OntoWriter output](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoWriter_output.png)
+![OntoWriter output](https://github.com/G-Node/OEN/blob/master/documentation/images/OntoWriter_output.png)
 
 ##NeurolExporter
 
@@ -238,7 +238,7 @@ About which more information is provided thereafter.
 oen_ConceptBranch.csv
 The contents of the first row of this file are used as a template to determine the headers to be used in the csv file that is planned to include the owl contents.
 
-![Figure 9: OEN in Neurolex](https://github.com/G-Node/OEN/blob/classif/documentation/images/oen_ConceptBranch.png)
+![Figure 9: OEN in Neurolex](https://github.com/G-Node/OEN/blob/master/documentation/images/oen_ConceptBranch.png)
 
 _Figure 9: OEN in Neurolex format._
 
