@@ -241,6 +241,7 @@ The contents of the first row of this file are used as a template to determine t
 ![Figure 9: OEN in Neurolex](https://github.com/G-Node/OEN/blob/classif/documentation/images/oen_ConceptBranch.png)
 
 _Figure 9: OEN in Neurolex format._
+
 In principle, since oen_ConceptBranch.csv is obtained directly from the neurolex website, no amount of editing should be necessary before so using its formatting as template for generating our own csv file.
 Once a copy of the owl file (named oen_term.owl), the contents of which are to be exported to a new csv file, has been deposited alongside oen_ConceptBranch.csv in the NeurolexPorter_input folder, the exporting can be performed.
 
