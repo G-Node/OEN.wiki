@@ -71,7 +71,9 @@ Output files should get created as script finishes running.
 
 ## OntoMapper
 
-Generates files in which metadata available for a list of terms from a subset of ontologies is collected and organised, to assist in discriminating between terms that can be imported from other ontologies and those requiring de novo creation.
+OntoMapper is a python script that connects to different SPARQL endpoint to map a list of terms against different  biomedical ontologies and return potential mappings. 
+
+As input, OntoMapper takes a csv file containing a list of terms (see below, list of terms.csv) and a file Generates files in which metadata available for a list of terms from a subset of ontologies is collected and organised, to assist in discriminating between terms that can be imported from other ontologies and those requiring de novo creation.
 
 ![Figure 1: OntoMapper](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoMapper_principle.jpg)
 
