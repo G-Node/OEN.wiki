@@ -4,7 +4,7 @@ The development of OEN follows the [OBO Foundry principles](http://www.obofoundr
 
 To start building the ontology, we created a dedicated namespace: http://purl.org/incf/ontology/ExperimentalNeurophysiology/oen_term.owl and a range of ids: oen_xxxxxxx (7digits).
 
-The first version of the OEN owl file, called [oen_obi.owl](https://github.com/G-Node/OEN/blob/classif/oen_obi.owl) imports the full version of OBI to guarantee the consistency of the term metadata schema. However, as the size of OBI is continuously growing and the model is getting more complex, it is cumbersome to work with this first version of OEN. 
+The first version of the OEN owl file, called [oen_obi.owl](https://github.com/G-Node/OEN/blob/master/oen_obi.owl) imports the full version of OBI to guarantee the consistency of the term metadata schema. However, as the size of OBI is continuously growing and the model is getting more complex, it is cumbersome to work with this first version of OEN. 
 
 To quick start our work, we created an OEN Terminology [oen_term.owl] (https://github.com/G-Node/OEN/blob/master/oen_term.owl) using the same exact OBI metadata schema. For this purpose, we manually copied the main metadata fields in the latest OBI version into our owl document. 
 In addition, we imported the relevant OBI/BFO classes using the [OntoFox service](http://ontofox.hegroup.org/index.php). The key superclasses that were selected are the following:
@@ -25,7 +25,7 @@ Import terms as subclass of thing. This can be modified with a short script to d
 
 The creation of the OEN terminology followed the simple iterative process described in figure 1 (see below). 
 
-![Figure 1: OEN design workflow](https://github.com/G-Node/OEN/blob/classif/documentation/images/OEN_Workflow.png)
+![Figure 1: OEN design workflow](https://github.com/G-Node/OEN/blob/master/documentation/images/OEN_Workflow.png)
 _Figure 1: OEN design workflow_
 
 The first step was to collect terms and concepts from various sources. Once these terms centralized, we started to categorize them into concepts describing the content of the data (Neurophysiological concept) and concepts describing the context of the data (Device/Method concept).
@@ -45,7 +45,7 @@ The 692 terms describing devices were collected in a spreadsheet for mapping wit
 
 ###2. Mapping device term collection to relevant existing ontologies
 
-With such large number of terms, it is clearly cumbersome to do such mapping manually. In order to ease the process, we developed [OntoMapper](https://github.com/G-Node/OEN/blob/classif/pyscripts/OntoMapper/ontomapper_main.py), a python script to automatically connect to the defined sparql endpoint (here Ontofox, Bioportal and Neurolex), format a query specific to each repositories to gather terms with the same label. This is done using a string comparison (REGEX). For composed words, we mapped for the whole word and its parts. All the results of these mapping are stored in a dedicated data model and were exported in various csv files (see [csvdict.csv](https://github.com/G-Node/OEN/blob/classif/pyscripts/data/OntoMapper_data/OntoMapper_output/csvdict.csv), [MappingSummary.csv](https://github.com/G-Node/OEN/blob/classif/pyscripts/data/OntoMapper_data/OntoMapper_output/MappingSummary.csv) and [MappingDashboard.csv](https://github.com/G-Node/OEN/blob/classif/pyscripts/data/OntoMapper_data/OntoMapper_output/MappingDashboard.csv)).
+With such large number of terms, it is clearly cumbersome to do such mapping manually. In order to ease the process, we developed [OntoMapper](https://github.com/G-Node/OEN/blob/master/pyscripts/OntoMapper/ontomapper_main.py), a python script to automatically connect to the defined sparql endpoint (here Ontofox, Bioportal and Neurolex), format a query specific to each repositories to gather terms with the same label. This is done using a string comparison (REGEX). For composed words, we mapped for the whole word and its parts. All the results of these mapping are stored in a dedicated data model and were exported in various csv files (see [csvdict.csv](https://github.com/G-Node/OEN/blob/master/pyscripts/data/OntoMapper_data/OntoMapper_output/csvdict.csv), [MappingSummary.csv](https://github.com/G-Node/OEN/blob/master/pyscripts/data/OntoMapper_data/OntoMapper_output/MappingSummary.csv) and [MappingDashboard.csv](https://github.com/G-Node/OEN/blob/master/pyscripts/data/OntoMapper_data/OntoMapper_output/MappingDashboard.csv)).
 As the number of Biomedical ontologies is large, we selected few ontologies of interest for this mapping: [Neurolex](http://neurolex.org/wiki/Main_Page), [OBI](http://obi-ontology.org/page/Main_Page), [ERO](https://code.google.com/p/eagle-i/) and [NEMO](http://nemo.nic.uoregon.edu/wiki/NEMO). 
 
 ###3. Categorizing term and validating/extending mapping results
@@ -65,7 +65,7 @@ Extend input file with list of mapped terms. Use superclasses to classify the im
 
 ###5. Create new OEN terms
 
-For this, we created the [OntoWriter script](https://github.com/G-Node/OEN/blob/classif/pyscripts/OntoWriter/ontowriter_main.py). This script writes directly terms into the oen_term.owl file from a csv file and attribute automatically oen_ids from "oen_0000001" to "oen_0000999".
+For this, we created the [OntoWriter script](https://github.com/G-Node/OEN/blob/master/pyscripts/OntoWriter/ontowriter_main.py). This script writes directly terms into the oen_term.owl file from a csv file and attribute automatically oen_ids from "oen_0000001" to "oen_0000999".
 All the new terms are automatically considered as subclasses of oen_0000000: unclassified terms.
 
 ###6. Classifying the terms
