@@ -79,8 +79,8 @@ _Figure 1: OntoMapper: mapping terms to biomedical ontologies._
 
 As [input](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_input), OntoMapper takes two csv files: 
 
-*list of terms.csv containing a list of terms to be mapped (see below)
-*ontology_metadata_schema.csv, a file defining the target ontologies and the associated term metadata (see below).
+* **list of terms.csv** containing a list of terms to be mapped (see below)
+* **ontology_metadata_schema.csv**, a file defining the target ontologies and the associated term metadata (see below).
 
 Using these information, OntoMapper creates the related SPARQL query and gather the json result into a dedicated data model. This data is then exported into csv files that are described below and can be found [here](https://github.com/G-Node/OEN/tree/classif/pyscripts/data/OntoMapper_data/OntoMapper_output). 
 
@@ -150,7 +150,7 @@ _column E “definition”_ potential description attached to (col C) content, u
 
 ![Figure 4: csvdict](https://github.com/G-Node/OEN/blob/classif/documentation/images/csvdict.png)
 
-_Figure 4: OntoMapper input: Ontology information._
+_Figure 4: OntoMapper output: csvdict._
 
 **MappingDashboard.csv**
 
@@ -159,7 +159,7 @@ Similar to csvdict.csv, terms are listed in column A, however all the informatio
 
  ![Figure 5: Mapping Dashboard](https://github.com/G-Node/OEN/blob/classif/documentation/images/MappingDashboard.png)
 
-_Figure 5: OntoMapper input: Ontology information._
+_Figure 5: OntoMapper output: Mapping Dashboard._
 
 **MappingSummary.csv**
 
@@ -172,13 +172,14 @@ Similar to csvdict.csv, terms are listed in column A, however information for ea
 
 ![Figure 6: Mapping Summary](https://github.com/G-Node/OEN/blob/classif/documentation/images/MappingSummary.png)
 
-_Figure 6: OntoMapper input: Ontology information._
+_Figure 6: OntoMapper output: Mapping Summary._
 
 ##OntoWriter
 
 OntoWriter is a python script that appends new classes into a pre-existing OWL file. The script loads the OWL file and then write the additional RDF/XML content.
 
 ![OntoWriter Principles](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoWriter_principle.jpg)
+
 _Figure 7: OntoWriter: General principle._
 
 Each new class is allocated:
@@ -237,8 +238,9 @@ About which more information is provided thereafter.
 oen_ConceptBranch.csv
 The contents of the first row of this file are used as a template to determine the headers to be used in the csv file that is planned to include the owl contents.
 
-![OEN in Neurolex](https://github.com/G-Node/OEN/blob/classif/documentation/images/oen_ConceptBranch.png)
+![Figure 9: OEN in Neurolex](https://github.com/G-Node/OEN/blob/classif/documentation/images/oen_ConceptBranch.png)
 
+_Figure 9: OEN in Neurolex format._
 In principle, since oen_ConceptBranch.csv is obtained directly from the neurolex website, no amount of editing should be necessary before so using its formatting as template for generating our own csv file.
 Once a copy of the owl file (named oen_term.owl), the contents of which are to be exported to a new csv file, has been deposited alongside oen_ConceptBranch.csv in the NeurolexPorter_input folder, the exporting can be performed.
 
