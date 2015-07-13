@@ -132,10 +132,15 @@ Terms to be imported can be retrieved in the form of an owl file called external
 **csvdict.csv**
 
 Most complete report of sparql query results.
+
 _column A “term”_, the particular label used to perform the sparql query, these are either terms from the custom list, or also individual words for those that were compound made of separate words.
+
 _column B “property”_, the annotation properties for which some content was retrieved from query in each ontology about a particular (col A) term.
+
 _column C “content”_, the corresponding content attached to the (col B) annotation property .
+
 _column D “id”_, potential identifier attached to (col C) content, used when the annotation property “related” was included in custom list.
+
 _column E “definition”_ potential description attached to (col C) content, used when the annotation property “related” was included in custom list.
 
 ![Figure 4: csvdict](https://github.com/G-Node/OEN/blob/classif/documentation/images/csvdict.png)
