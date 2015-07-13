@@ -171,29 +171,28 @@ _Figure 6: OntoMapper input: Ontology information._
 
 ##OntoWriter
 
-Append new classes to pre-existing OWL file.
-
-Each new class is allocated:
-	- an incremental oen identifier,
-	- one of the listed labels,
-	- corresponding dc:source annotation,
-	- direct superclass “unclassified term”.
+OntoWriter is a python script that appends new classes into a pre-existing OWL file. The script loads the OWL file and then write the additional RDF/XML content.
 
 ![OntoWriter Principles](https://github.com/G-Node/OEN/blob/classif/documentation/images/OntoWriter_principle.jpg)
+_Figure 7: OntoWriter: General principle._
 
-User can proceed with adequate modifications of files contained in the following folder:
-OEN > pyscripts > data > OntoWriter_data > OntoWriter_input
-The name of the file is:
-unmapped_terms.csv
+Each new class is allocated:
 
-About which more information regarding its editing is provided below.
+* an incremental oen identifier,
+* one of the listed labels,
+* corresponding dc:source annotation,
+* direct superclass “unclassified term”.
 
-unmapped_terms.csv
-column A, labels of terms to be included.
-column B, provenance information corresponding to each term, terminology of origin (e.g. odML terminilogy or Helmholtz, etc.), will provide content to the annotation property “dc:source”.
+**unmapped_terms.csv** is the input file for OntoWriter.
+
+_column A_, labels of terms to be included.
+
+_column B_, provenance information corresponding to each term, terminology of origin (e.g. odML terminilogy or Helmholtz, etc.), will provide content to the annotation property “dc:source”.
+
 User may modify, add or remove freely inside this pattern.
 
 ![OntoWriter Terms](https://github.com/G-Node/OEN/blob/classif/documentation/images/unmapped_terms.png)
+_Figure 8: OntoWriter: Input._
 
 Once unmapped_terms.csv has been edited to some satisfactory degree, and a copy of the owl file (named oen_term.owl) inside which terms should be included has been deposited alongside it in the OntoWriter_input folder, the including can be performed.
 
