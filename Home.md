@@ -13,9 +13,9 @@ In this documentation, you will find the following topics:
 
 2. [An overview of OEN design](https://github.com/G-Node/OEN/wiki/Designing-OEN:-general-principles)
 
-3. [A description of the python tool suite used to create OEN]()
+3. [A description of the python tool suite used to create OEN](https://github.com/G-Node/OEN/wiki/Python-tool-suite)
 
-4. [The references cited in this documentation]()
+4. [The references cited in this documentation](https://github.com/G-Node/OEN/wiki/References)
 
 You can find a pdf version of the documentation [here](http://purl.org/incf/ontology/Computational_Neurosciences/Documentation/CNOv0_5Documentation.pdf)
 
