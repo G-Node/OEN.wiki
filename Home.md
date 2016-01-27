@@ -21,7 +21,7 @@ You can find a pdf version of the documentation [here](http://purl.org/incf/onto
 
 ##Contribute to OEN
 Some terms are still missing. **Please help us adding new terms, by submitting a [templated form](http://issuetemplate.com/#/G-Node/OEN/NewTermRequest)**, or equivalently by posting an issue using the label "new term".
-In the comment, please provide the following information:
+In the latter case, in the comment, please provide the following information:
 
     * label
     * definition
