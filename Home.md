@@ -20,8 +20,7 @@ In this documentation, you will find the following topics:
 You can find a pdf version of the documentation [here](http://purl.org/incf/ontology/Computational_Neurosciences/Documentation/CNOv0_5Documentation.pdf)
 
 ##Contribute to OEN
-Some terms are still missing. **Please help us adding new terms, by posting an issue using the label "new term".** or equivalently submitting a [templated form](http://issuetemplate.com/#/G-Node/OEN/NewTermRequest)
-
+Some terms are still missing. **Please help us adding new terms, by submitting a [templated form](http://issuetemplate.com/#/G-Node/OEN/NewTermRequest), or equivalently posting an issue using the label "new term".**
 In the comment, please provide the following information:
 
     * label
